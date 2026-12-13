@@ -1,16 +1,42 @@
-# React + Vite
+# BebekOrginal Portfolio (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Osobista strona portfolio prezentująca profil twórcy gier (Godot, Unity, PyGame) oraz interaktywną galerię projektów. Projekt stanowi migrację statycznej strony HTML/CSS/JS do architektury komponentowej w React z automatycznym budowaniem i wdrażaniem na GitHub Pages za pomocą GitHub Actions.
 
-Currently, two official plugins are available:
+## Wykorzystane technologie
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19 i JSX** – architektura oparta na komponentach, `props`, `useState` oraz `useEffect`
+- **JavaScript (ES6+)** – obsługa logiki aplikacji, filtrowania oraz pobierania danych z pliku JSON
+- **HTML5 i CSS3** – semantyczna struktura oraz responsywny układ (RWD dla ekranów desktopowych i mobilnych)
+- **Vite** – środowisko deweloperskie i narzędzie do budowania paczki produkcyjnej
+- **Node.js i npm** – zarządzanie zależnościami i skryptami projektu
 
-## React Compiler
+## Funkcjonalności
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Responsywna nawigacja** – rozwijane menu mobilne oraz automatyczne dopasowanie paska nawigacyjnego przy przewijaniu strony.
+- **Interaktywna karuzela projektów** – automatyczna zmiana slajdów co 5 sekund, wstrzymywanie po najechaniu kursorem lub aktywacji klawiaturą oraz ręczne przełączanie przyciskami.
+- **Filtrowanie projektów po technologii** – dynamiczne filtrowanie gier według użytego silnika (`All`, `Godot`, `Unity`, `PyGame`) z wykorzystaniem hooka `useState`.
 
-## Expanding the Oxlint configuration
+## Uruchomienie projektu lokalnie
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Sklonuj repozytorium:
+   ```bash
+   git clone [https://github.com/bebekorginal/bebek-portfolio.git](https://github.com/bebekorginal/bebek-portfolio.git)
+   cd bebek-portfolio
+   ```
+2. Zainstaluj zależności:
+   ```bash
+   npm install
+   ```
+3. Uruchom serwer deweloperski:
+   ```bash
+   npm run dev
+   ```
+4. Zbuduj wersję produkcyjną (opcjonalnie):
+   ```bash
+   npm run build
+   ```
+
+## Linki
+
+- **Repozytorium GitHub:** https://github.com/bebekorginal/bebek-portfolio
+- **Opublikowana strona (GitHub Pages):** https://bebekorginal.github.io/bebek-portfolio/
