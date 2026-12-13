@@ -20,7 +20,7 @@ Osobista strona portfolio prezentująca profil twórcy gier (Godot, Unity, PyGam
 
 1. Sklonuj repozytorium:
    ```bash
-   git clone [https://github.com/bebekorginal/bebek-portfolio.git](https://github.com/bebekorginal/bebek-portfolio.git)
+   git clone https://github.com/bebekorginal/bebek-portfolio.git
    cd bebek-portfolio
    ```
 2. Zainstaluj zależności:
